@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="17" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="v1.bff-service" options="-parameters" />
+      <module name="v1.bff-service.main" options="-parameters" />
+      <module name="v1.bff-service.test" options="-parameters" />
+      <module name="v1.discovery-service" options="-parameters" />
+      <module name="v1.discovery-service.main" options="-parameters" />
+      <module name="v1.discovery-service.test" options="-parameters" />
+      <module name="v1.dlq-processor-service" options="-parameters" />
+      <module name="v1.dlq-processor-service.main" options="-parameters" />
+      <module name="v1.dlq-processor-service.test" options="-parameters" />
+      <module name="v1.execution-service" options="-parameters" />
+      <module name="v1.execution-service.main" options="-parameters" />
+      <module name="v1.execution-service.test" options="-parameters" />
+      <module name="v1.frontend-service" options="-parameters" />
+      <module name="v1.frontend-service.main" options="-parameters" />
+      <module name="v1.frontend-service.test" options="-parameters" />
+      <module name="v1.gateway-service" options="-parameters" />
+      <module name="v1.gateway-service.main" options="-parameters" />
+      <module name="v1.gateway-service.test" options="-parameters" />
+      <module name="v1.monitoring-service" options="-parameters" />
+      <module name="v1.monitoring-service.main" options="-parameters" />
+      <module name="v1.monitoring-service.test" options="-parameters" />
+      <module name="v1.notify-service" options="-parameters" />
+      <module name="v1.notify-service.main" options="-parameters" />
+      <module name="v1.notify-service.test" options="-parameters" />
+      <module name="v1.trigger-service" options="-parameters" />
+      <module name="v1.trigger-service.main" options="-parameters" />
+      <module name="v1.trigger-service.test" options="-parameters" />
+      <module name="v1.workflow-service" options="-parameters" />
+      <module name="v1.workflow-service.main" options="-parameters" />
+      <module name="v1.workflow-service.test" options="-parameters" />
+    </option>
+  </component>
+</project>
